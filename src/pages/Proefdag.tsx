@@ -6,6 +6,7 @@ import content from '../content/proefdag.json';
 import { site, telLink } from '../site';
 import PageHero from '../components/PageHero';
 import { submitNetlifyForm } from '../netlifyForms';
+import Honeypot, { HONEYPOT_NAME, honeypotValue } from '../components/Honeypot';
 
 /* De proefdag is een echte volgorde, dus de nummering betekent iets. */
 const expectations = content.stappen.map((s, i) => ({
@@ -27,11 +28,13 @@ export default function Proefdag() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!selectedDate || !selectedTime) return;
+    const bot = honeypotValue(e.currentTarget as HTMLFormElement);
     setIsSending(true);
     setSendFailed(false);
     try {
       await submitNetlifyForm('proefdag', {
         ...formData,
+        [HONEYPOT_NAME]: bot,
         moment: `${format(selectedDate, 'EEEE d MMMM yyyy', { locale: nl })} om ${selectedTime}`,
       });
       setIsBooked(true);
@@ -137,6 +140,8 @@ export default function Proefdag() {
 
               <div className="border border-hairline p-6 sm:p-8">
                 <form onSubmit={handleSubmit} className="space-y-5">
+                  {/* Vooraan: space-y geeft alle kinderen behalve de laatste ondermarge. */}
+                  <Honeypot />
                   {fields.map((field) => (
                     <div key={field.id}>
                       <label htmlFor={field.id} className="label">

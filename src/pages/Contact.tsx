@@ -6,6 +6,7 @@ import content from '../content/contact.json';
 import { site, telLink, mailLink } from '../site';
 import { submitNetlifyForm } from '../netlifyForms';
 import MapEmbed from '../components/MapEmbed';
+import Honeypot, { HONEYPOT_NAME, honeypotValue } from '../components/Honeypot';
 
 const c = site.contact;
 
@@ -29,10 +30,11 @@ export default function Contact() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    const bot = honeypotValue(e.currentTarget as HTMLFormElement);
     setIsSending(true);
     setSendFailed(false);
     try {
-      await submitNetlifyForm('contact', formData);
+      await submitNetlifyForm('contact', { ...formData, [HONEYPOT_NAME]: bot });
     } catch {
       setSendFailed(true);
       return;
@@ -122,6 +124,8 @@ export default function Contact() {
               <p className="mt-4 text-ink-soft leading-relaxed">{content.formulier.intro}</p>
 
               <form onSubmit={handleSubmit} className="mt-9 space-y-6">
+                {/* Vooraan: space-y geeft alle kinderen behalve de laatste ondermarge. */}
+                <Honeypot />
                 <div>
                   <label htmlFor="naam" className="label">
                     Naam <span aria-hidden="true">*</span>
