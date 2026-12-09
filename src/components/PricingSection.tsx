@@ -14,7 +14,7 @@ export default function PricingSection() {
           <p className="mt-5 text-lg leading-relaxed text-ink-soft">{tarieven.intro}</p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {tarieven.pakketten.map((plan) => (
             <div
               key={plan.naam}
