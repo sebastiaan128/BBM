@@ -206,13 +206,13 @@
   },
   "tarieven": {
     "eyebrow": "Tarieven",
-    "titel": "Geen inschrijfgeld, geen opzegtermijn",
-    "intro": "Je betaalt per les, per strippenkaart of per pakket. Wat je niet gebruikt, betaal je niet.",
+    "titel": "Geen inschrijfgeld, maandelijks opzegbaar",
+    "intro": "Per les, met een strippenkaart of met een abonnement. Je kiest wat past bij hoe vaak je traint.",
     "pakketten": [
       {
         "naam": "Groepstraining",
         "ondertitel": "Bootcamp, tabata, zumba en calisthenics",
-        "prijs": "€7,-",
+        "prijs": "€8,-",
         "per": "per les",
         "punten": [
           "Maximaal 8 personen per groep",
@@ -227,7 +227,7 @@
       {
         "naam": "Personal training",
         "ondertitel": "Eén op één, zestig minuten",
-        "prijs": "€52,50",
+        "prijs": "€55,-",
         "per": "per sessie",
         "punten": [
           "Persoonlijk trainingsschema",
@@ -240,14 +240,29 @@
         "uitgelicht": true
       },
       {
+        "naam": "Abonnement",
+        "ondertitel": "Onbeperkt fitness en groepslessen",
+        "prijs": "€39,-",
+        "per": "per maand",
+        "punten": [
+          "Zo vaak sporten als je wilt",
+          "Alle groepslessen inbegrepen",
+          "Persoonlijk trainingsschema",
+          "Maandelijks opzegbaar"
+        ],
+        "knop": "Bekijk de abonnementen",
+        "link": "/tarieven#combi",
+        "uitgelicht": false
+      },
+      {
         "naam": "Strippenkaart",
         "ondertitel": "Tien groepslessen naar keuze",
-        "prijs": "€60,-",
-        "per": "€6,- per les",
+        "prijs": "€70,-",
+        "per": "€7,- per les",
         "punten": [
           "Geldig voor alle groepstrainingen",
           "Een jaar geldig",
-          "Je bespaart €30,-",
+          "Je bespaart €10,-",
           "Goed te combineren met personal training"
         ],
         "knop": "Koop een strippenkaart",
@@ -255,7 +270,7 @@
         "uitgelicht": false
       }
     ],
-    "onderTekst": "Er zijn ook tarieven voor kids, duo-training en bedrijven, en voordeelpakketten vanaf vijf sessies."
+    "onderTekst": "Er zijn ook tarieven voor kids, duo-training en bedrijven, en personal training met onbeperkt sporten vanaf €125,- per maand."
   },
   "contact": {
     "eyebrow": "Contact",

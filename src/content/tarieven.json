@@ -2,7 +2,7 @@
   "hero": {
     "eyebrow": "Tarieven",
     "titel": "Alles op een rij, zonder kleine lettertjes",
-    "intro": "Geen inschrijfgeld en geen opzegtermijn. Je betaalt per les, per strippenkaart of per pakket.",
+    "intro": "Geen inschrijfgeld. Losse lessen en strippenkaarten zitten nergens aan vast, abonnementen zijn maandelijks opzegbaar.",
     "foto": "/fotos-bron/schijven.jpg",
     "fotoAlt": "Halterschijven in het rek in de sportschool"
   },
@@ -10,11 +10,13 @@
     {
       "id": "personal-training",
       "titel": "Personal training",
+      "tab": "Personal training",
+      "tabKort": "PT",
       "intro": "Eén op één, zestig minuten per sessie. Hoe meer sessies, hoe lager het tarief.",
       "regels": [
         {
           "naam": "Losse sessie",
-          "prijs": "€52,50",
+          "prijs": "€55,-",
           "eenheid": "per sessie",
           "toelichting": "Flexibel en vrijblijvend",
           "meestGekozen": false
@@ -27,10 +29,10 @@
           "meestGekozen": true
         },
         {
-          "naam": "1 uur per week pt inclusief onbeperkt sporten",
-          "prijs": "€210,-",
-          "eenheid": "",
-          "toelichting": "Je bespaart €36,- per maand",
+          "naam": "1 uur PT per week + onbeperkt sporten",
+          "prijs": "€220,-",
+          "eenheid": "per maand",
+          "toelichting": "Fitness en groepslessen inbegrepen, je bespaart €39,- per maand",
           "meestGekozen": false
         }
       ]
@@ -38,19 +40,21 @@
     {
       "id": "groepstraining",
       "titel": "Groepstraining",
+      "tab": "Groepstraining",
+      "tabKort": "Groep",
       "intro": "Bootcamp, tabata, zumba en calisthenics. Maximaal acht personen per les.",
       "regels": [
         {
           "naam": "Losse les",
-          "prijs": "€7,-",
+          "prijs": "€8,-",
           "eenheid": "per les",
           "toelichting": "Alle groepslessen",
           "meestGekozen": false
         },
         {
           "naam": "Strippenkaart 10 lessen",
-          "prijs": "€60,-",
-          "eenheid": "€6,- per les",
+          "prijs": "€70,-",
+          "eenheid": "€7,- per les",
           "toelichting": "1 jaar geldig, je bespaart €10,-",
           "meestGekozen": true
         }
@@ -58,28 +62,30 @@
     },
     {
       "id": "combi",
-      "titel": "Abonnementen onbeperkt Fitness en Groepslessen",
-      "intro": "Personal training naast je groepslessen, in één pakket.",
+      "titel": "Abonnementen: onbeperkt fitness en groepslessen",
+      "tab": "Abonnementen",
+      "tabKort": "Abo",
+      "intro": "Onbeperkt sporten, met of zonder personal training erbij. Maandelijks opzegbaar.",
       "regels": [
         {
-          "naam": "Onbeperkt Fitness en groepslessen",
-          "prijs": "€36,-",
+          "naam": "Onbeperkt fitness en groepslessen",
+          "prijs": "€39,-",
           "eenheid": "per maand",
           "toelichting": "Inclusief trainingsschema",
           "meestGekozen": false
         },
         {
-          "naam": "Onbeperkt Fitness en groepslessen + 1/2 uur PT per week",
-          "prijs": "€120,-",
+          "naam": "Onbeperkt + ½ uur PT per week",
+          "prijs": "€125,-",
           "eenheid": "per maand",
-          "toelichting": "Je bespaart €36,-",
+          "toelichting": "Fitness, groepslessen en een half uur PT, je bespaart €24,-",
           "meestGekozen": true
         },
         {
-          "naam": "Onbeperkt Fitness en groepslessen + 1 uur PT per week",
-          "prijs": "€210,-",
+          "naam": "Onbeperkt + 1 uur PT per week",
+          "prijs": "€220,-",
           "eenheid": "per maand",
-          "toelichting": "Je bespaart €36,-",
+          "toelichting": "Fitness, groepslessen en een uur PT, je bespaart €39,-",
           "meestGekozen": false
         }
       ]
@@ -87,6 +93,8 @@
     {
       "id": "overig",
       "titel": "Kids, duo en bedrijven",
+      "tab": "Kids, duo & bedrijven",
+      "tabKort": "Kids & duo",
       "intro": "Aangepaste tarieven voor jeugd, samen trainen en teams.",
       "regels": [
         {
@@ -99,37 +107,39 @@
         {
           "naam": "Kids fitness, 10 lessen",
           "prijs": "€50,-",
-          "eenheid": "€16,- per les",
-          "toelichting": "Je bespaart €20,-",
+          "eenheid": "€5,- per les",
+          "toelichting": "Je bespaart €10,-",
           "meestGekozen": false
         },
         {
-          "naam": "Duo personal training, losse sessie",
-          "prijs": "€52,50",
+          "naam": "Duo PT, losse sessie",
+          "prijs": "€55,-",
           "eenheid": "per uur",
           "toelichting": "Samen trainen, samen betalen",
           "meestGekozen": false
         },
         {
-          "naam": "Duo personal training 1 uur per week inclusief onbeperkt Fitness",
-          "prijs": "€220,-",
+          "naam": "Duo PT, 1 uur per week",
+          "prijs": "€230,-",
           "eenheid": "per maand",
-          "toelichting": "Je bespaart €62,-",
+          "toelichting": "Inclusief onbeperkt fitness voor jullie allebei, je bespaart €68,-",
           "meestGekozen": false
         },
         {
           "naam": "Bedrijfstraining vanaf 5 personen",
           "prijs": "Op aanvraag",
           "eenheid": "",
-          "toelichting": "Maatwerk voor uw team",
-          "meestGekozen": false
+          "toelichting": "Maatwerk voor je team",
+          "meestGekozen": false,
+          "link": "/contact"
         },
         {
           "naam": "Bedrijfstraining, vast contract",
           "prijs": "Op aanvraag",
           "eenheid": "",
           "toelichting": "Wekelijks op een vast moment",
-          "meestGekozen": false
+          "meestGekozen": false,
+          "link": "/contact"
         }
       ]
     }

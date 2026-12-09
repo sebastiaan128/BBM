@@ -133,7 +133,27 @@ export default function PersonalTrainingPage() {
               <p className="mono text-xs text-paper/50 mt-1">{prijsTekst(prijzen.voordeel.per)}</p>
               <p className="mt-5 text-sm leading-relaxed text-paper/70">{prijzen.voordeel.tekst}</p>
             </div>
+            <div className="card p-8 sm:col-span-2 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-5">
+              <div>
+                <h3 className="display-md text-ink">{prijzen.vast.naam}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-stone max-w-md">{prijzen.vast.tekst}</p>
+              </div>
+              <div className="sm:text-right shrink-0">
+                <p className="mono text-4xl text-ink">{prijsTekst(prijzen.vast.prijs)}</p>
+                <p className="mono text-xs text-stone mt-1">{prijsTekst(prijzen.vast.per)}</p>
+              </div>
+            </div>
           </div>
+
+          <p className="mt-6 text-[0.9375rem] text-ink-soft">
+            {prijsTekst(prijzen.duo.tekst)}{' '}
+            <Link
+              to={prijzen.duo.link}
+              className="font-medium text-ink underline decoration-lime decoration-2 underline-offset-4 hover:text-moss transition-colors duration-150 ease-smooth"
+            >
+              {prijzen.duo.knop}
+            </Link>
+          </p>
 
           <h3 className="mono text-[0.6875rem] uppercase tracking-[0.16em] text-stone mt-14 mb-5">
             {prijzen.inbegrepenTitel}

@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import Navigation from './components/Navigation';
 import Footer from './components/Footer';
@@ -8,13 +8,30 @@ import useRoutePrefetch from './hooks/useRoutePrefetch';
 import seo from './content/seo.json';
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
+  const vorigPad = useRef<string | null>(null);
   useEffect(() => {
+    // Alleen bij een andere pagina ingrijpen; een anker binnen dezelfde
+    // pagina (de tabs op /tarieven) scrollt de browser zelf, soepel.
+    if (vorigPad.current === pathname) return;
+    vorigPad.current = pathname;
+    // Een link als /tarieven#combi springt naar die tabel. De pagina kan nog
+    // aan het laden zijn, dus we zoeken het anker een paar frames lang.
+    if (hash) {
+      let pogingen = 0;
+      const zoek = () => {
+        const doel = document.getElementById(decodeURIComponent(hash.slice(1)));
+        if (doel) doel.scrollIntoView({ behavior: 'instant', block: 'start' });
+        else if (pogingen++ < 60) requestAnimationFrame(zoek);
+      };
+      zoek();
+      return;
+    }
     // Expliciet 'instant': html heeft scroll-behavior: smooth voor de ankers
     // op de pagina zelf, en zonder deze regel rijdt de nieuwe pagina bij elke
     // navigatie eerst helemaal naar boven.
     window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [pathname]);
+  }, [pathname, hash]);
   return null;
 }
 
